@@ -1,7 +1,7 @@
 {
  "generated": "2026-08-16T21:19:09.752Z",
  "marketVintage": "2026-08-16T21:19:09.752Z",
- "householdVintage": "2026-11-09T23:08:22.670Z",
+ "householdVintage": "2026-12-11T06:47:03.261Z",
  "vintagesAligned": false,
  "acquisitionFingerprint": "8581a5137d0a64c4365d7a515cab82776808b98caf8bf4f6930c45c2d221d52b",
  "start": "2007-01",
@@ -36,8 +36,8 @@
   {
    "month": "2007-05",
    "market": 22,
-   "household": 43,
-   "divergence": -21
+   "household": 42,
+   "divergence": -20
   },
   {
    "month": "2007-06",
@@ -162,8 +162,8 @@
   {
    "month": "2009-02",
    "market": 85,
-   "household": 85,
-   "divergence": 0
+   "household": 84,
+   "divergence": 1
   },
   {
    "month": "2009-03",
@@ -222,8 +222,8 @@
   {
    "month": "2009-12",
    "market": 24,
-   "household": 83,
-   "divergence": -59
+   "household": 82,
+   "divergence": -58
   },
   {
    "month": "2010-01",
@@ -360,8 +360,8 @@
   {
    "month": "2011-11",
    "market": 47,
-   "household": 60,
-   "divergence": -13
+   "household": 59,
+   "divergence": -12
   },
   {
    "month": "2011-12",
@@ -666,8 +666,8 @@
   {
    "month": "2016-02",
    "market": 32,
-   "household": 23,
-   "divergence": 9
+   "household": 22,
+   "divergence": 10
   },
   {
    "month": "2016-03",
@@ -834,8 +834,8 @@
   {
    "month": "2018-06",
    "market": 26,
-   "household": 20,
-   "divergence": 6
+   "household": 19,
+   "divergence": 7
   },
   {
    "month": "2018-07",
@@ -1038,8 +1038,8 @@
   {
    "month": "2021-04",
    "market": 13,
-   "household": 30,
-   "divergence": -17
+   "household": 29,
+   "divergence": -16
   },
   {
    "month": "2021-05",
@@ -1188,8 +1188,8 @@
   {
    "month": "2023-05",
    "market": 54,
-   "household": 24,
-   "divergence": 30
+   "household": 23,
+   "divergence": 31
   },
   {
    "month": "2023-06",
@@ -1212,8 +1212,8 @@
   {
    "month": "2023-09",
    "market": 59,
-   "household": 27,
-   "divergence": 32
+   "household": 26,
+   "divergence": 33
   },
   {
    "month": "2023-10",
@@ -1356,8 +1356,8 @@
   {
    "month": "2025-09",
    "market": 25,
-   "household": 24,
-   "divergence": 1
+   "household": 23,
+   "divergence": 2
   },
   {
    "month": "2025-11",
@@ -1404,20 +1404,20 @@
   {
    "month": "2026-06",
    "market": 30,
-   "household": 27,
-   "divergence": 3
+   "household": 26,
+   "divergence": 4
   },
   {
    "month": "2026-07",
    "market": 37,
-   "household": 25,
-   "divergence": 12
+   "household": 26,
+   "divergence": 11
   },
   {
    "month": "2026-08",
    "market": 24,
-   "household": 26,
-   "divergence": -2
+   "household": 27,
+   "divergence": -3
   }
  ]
 }

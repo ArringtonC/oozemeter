@@ -1,17 +1,17 @@
 {
- "generated": "2026-11-09T23:08:22.670Z",
+ "generated": "2026-12-11T06:47:03.261Z",
  "methodologyVersion": "3.0.0",
- "month": "2026-09",
- "monthLabel": "September 2026",
- "prevMonth": "2026-08",
- "prevMonthLabel": "August 2026",
- "ooze": 29,
- "prevOoze": 26,
- "updatedLabel": "September 2026 reading · collected 2026-11-09",
+ "month": "2026-11",
+ "monthLabel": "November 2026",
+ "prevMonth": "2026-09",
+ "prevMonthLabel": "September 2026",
+ "ooze": 27,
+ "prevOoze": 29,
+ "updatedLabel": "November 2026 reading · collected 2026-12-11",
  "collection": {
   "status": "ok",
-  "changed": false,
-  "inputFingerprint": "7a45419dc3786708490b2b8925dfab5f126c4bff5b8e520124e304c020d80ad0",
+  "changed": true,
+  "inputFingerprint": "5290fe8c0cb76e31d5816ee100a0ede4908c96ed5494550d75f512ac5359d8fb",
   "fingerprintSchemaVersion": 3,
   "vintageRetentionPolicy": "retain-all-unique-schema-v3-manifests",
   "freshnessStatus": "current",
@@ -23,8 +23,8 @@
  },
  "lines": {
   "gas": {
-   "value": "$4.15",
-   "asOf": "2026-11-02",
+   "value": "$3.46",
+   "asOf": "2026-12-07",
    "cadence": "weekly",
    "source": {
     "publisher": "U.S. Energy Information Administration",
@@ -34,15 +34,15 @@
     "url": "https://fred.stlouisfed.org/series/GASREGW",
     "proxy": false
    },
-   "stress": 69,
-   "contrib": 5,
-   "delta": 7,
+   "stress": 55,
+   "contrib": 4,
+   "delta": -14,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "housing": {
-   "value": "7.18%",
-   "asOf": "2026-11-05",
+   "value": "7.23%",
+   "asOf": "2026-12-10",
    "cadence": "weekly",
    "source": {
     "publisher": "Freddie Mac",
@@ -56,18 +56,18 @@
     "publisher": "Federal Reserve Board",
     "seriesId": "DRSFRMACBS",
     "metric": "Residential mortgage delinquency at commercial banks",
-    "asOf": "2026-04-01",
+    "asOf": "2026-07-01",
     "proxy": true
    },
-   "stress": 48,
-   "contrib": 7,
-   "delta": 2,
+   "stress": 51,
+   "contrib": 8,
+   "delta": 3,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "credit": {
-   "value": "2.9%",
-   "asOf": "2026-04-01",
+   "value": "2.8%",
+   "asOf": "2026-07-01",
    "cadence": "quarterly",
    "source": {
     "publisher": "Federal Reserve Board",
@@ -78,32 +78,32 @@
     "proxy": false
    },
    "stress": 37,
-   "contrib": 6,
+   "contrib": 5,
    "delta": 0,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "auto": {
-   "value": "7.9%",
-   "asOf": "2026-04-01",
+   "value": "8.0%",
+   "asOf": "2026-07-01",
    "cadence": "quarterly",
    "source": {
     "publisher": "Federal Reserve Bank of New York",
     "transport": "NY Fed HHDC workbook",
     "seriesId": "Page 13 Data / AUTO",
     "metric": "Previously current auto balance entering 30+ delinquency",
-    "url": "https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/xls/HHD_C_Report_2026Q2",
+    "url": "https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/xls/HHD_C_Report_2026Q3",
     "proxy": false
    },
-   "stress": 47,
+   "stress": 49,
    "contrib": 5,
    "delta": 0,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "jobs": {
-   "value": "4.1%",
-   "asOf": "2026-10-01",
+   "value": "4.0%",
+   "asOf": "2026-11-01",
    "cadence": "monthly",
    "source": {
     "publisher": "U.S. Bureau of Labor Statistics",
@@ -116,19 +116,19 @@
    "secondary": {
     "publisher": "U.S. Department of Labor",
     "seriesId": "ICSA",
-    "value": 194750,
-    "asOf": "2026-10-31",
+    "value": 191750,
+    "asOf": "2026-12-05",
     "transform": "trailing four-week mean"
    },
-   "stress": 14,
-   "contrib": 3,
-   "delta": 1,
+   "stress": 12,
+   "contrib": 2,
+   "delta": -2,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "inflation": {
    "value": "3.7%",
-   "asOf": "2026-09-01",
+   "asOf": "2026-11-01",
    "cadence": "monthly",
    "source": {
     "publisher": "U.S. Bureau of Labor Statistics",
@@ -140,15 +140,15 @@
     "seasonalAdjustment": "not seasonally adjusted",
     "transform": "same-month year-over-year percent change"
    },
-   "stress": 36,
+   "stress": 35,
    "contrib": 3,
-   "delta": 5,
+   "delta": -1,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "financial": {
-   "value": "-0.48",
-   "asOf": "2026-10-30",
+   "value": "-0.42",
+   "asOf": "2026-12-04",
    "cadence": "weekly",
    "contributesToOoze": true,
    "source": {
@@ -160,17 +160,17 @@
     "proxy": false,
     "transform": "calendar-month mean"
    },
-   "stress": 11,
+   "stress": 14,
    "contrib": 0,
-   "delta": 1,
+   "delta": 3,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "foreclosures": {
-   "value": "1.9%",
-   "asOf": "2026-04-01",
+   "value": "1.8%",
+   "asOf": "2026-07-01",
    "cadence": "quarterly",
-   "stress": 22,
+   "stress": 21,
    "delta": -1,
    "contributesToOoze": false,
    "scoreWeight": 0,
@@ -185,14 +185,14 @@
    },
    "contrib": 0,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "manufacturing": {
-   "value": "2.2% YoY",
-   "asOf": "2026-09-01",
+   "value": "1.7% YoY",
+   "asOf": "2026-10-01",
    "cadence": "monthly",
-   "stress": 20,
-   "delta": -4,
+   "stress": 24,
+   "delta": 0,
    "contributesToOoze": false,
    "scoreWeight": 0,
    "calibrationStatus": "provisional-auxiliary",
@@ -208,20 +208,20 @@
    "secondary": {
     "publisher": "U.S. Census Bureau",
     "seriesId": "AMTMNO",
-    "value": 10.503464007283725,
-    "asOf": "2026-09-01",
+    "value": 13.221980142087641,
+    "asOf": "2026-10-01",
     "transform": "same-month year-over-year percent change"
    },
    "contrib": 0,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "debtBurden": {
-   "value": "21.1% of receipts",
-   "asOf": "2026-04-01",
+   "value": "21.8% of receipts",
+   "asOf": "2026-07-01",
    "cadence": "quarterly",
-   "stress": 71,
-   "delta": 0,
+   "stress": 74,
+   "delta": 3,
    "contributesToOoze": false,
    "scoreWeight": 0,
    "calibrationStatus": "provisional-auxiliary",
@@ -236,27 +236,27 @@
    "secondary": {
     "publisher": "U.S. Bureau of Economic Analysis",
     "seriesId": "FGRECPT",
-    "value": 6055.991,
-    "asOf": "2026-04-01",
+    "value": 6096.99,
+    "asOf": "2026-07-01",
     "transform": "denominator — federal current receipts"
    },
    "contrib": 0,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   }
  },
  "movers": [
   {
    "slug": "gas",
-   "delta": 7
-  },
-  {
-   "slug": "inflation",
-   "delta": 5
+   "delta": -14
   },
   {
    "slug": "housing",
-   "delta": 2
+   "delta": 3
+  },
+  {
+   "slug": "financial",
+   "delta": 3
   }
  ],
  "history": [
@@ -306,7 +306,7 @@
   ],
   [
    2003.917,
-   35
+   34
   ],
   [
    2004,
@@ -418,7 +418,7 @@
   ],
   [
    2006.25,
-   42
+   41
   ],
   [
    2006.333,
@@ -470,7 +470,7 @@
   ],
   [
    2007.333,
-   43
+   42
   ],
   [
    2007.417,
@@ -554,7 +554,7 @@
   ],
   [
    2009.083,
-   85
+   84
   ],
   [
    2009.167,
@@ -594,7 +594,7 @@
   ],
   [
    2009.917,
-   83
+   82
   ],
   [
    2010,
@@ -686,7 +686,7 @@
   ],
   [
    2011.833,
-   60
+   59
   ],
   [
    2011.917,
@@ -890,7 +890,7 @@
   ],
   [
    2016.083,
-   23
+   22
   ],
   [
    2016.167,
@@ -1002,7 +1002,7 @@
   ],
   [
    2018.417,
-   20
+   19
   ],
   [
    2018.5,
@@ -1138,7 +1138,7 @@
   ],
   [
    2021.25,
-   30
+   29
   ],
   [
    2021.333,
@@ -1238,7 +1238,7 @@
   ],
   [
    2023.333,
-   24
+   23
   ],
   [
    2023.417,
@@ -1254,7 +1254,7 @@
   ],
   [
    2023.667,
-   27
+   26
   ],
   [
    2023.75,
@@ -1350,7 +1350,7 @@
   ],
   [
    2025.667,
-   24
+   23
   ],
   [
    2025.833,
@@ -1382,26 +1382,30 @@
   ],
   [
    2026.417,
-   27
+   26
   ],
   [
    2026.5,
-   25
+   26
   ],
   [
    2026.583,
-   26
+   27
   ],
   [
    2026.667,
    29
+  ],
+  [
+   2026.833,
+   27
   ]
  ],
  "dials": {
   "costOfLiving": {
-   "score": 55,
-   "prev": 47,
-   "delta": 8,
+   "score": 49,
+   "prev": 55,
+   "delta": -6,
    "lines": [
     "gas",
     "inflation",
