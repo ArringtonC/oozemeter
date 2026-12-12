@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:47:03.261Z",
+ "generated": "2026-12-12T06:44:58.950Z",
  "methodologyVersion": "3.0.0",
  "month": "2026-11",
  "monthLabel": "November 2026",
@@ -7,10 +7,10 @@
  "prevMonthLabel": "September 2026",
  "ooze": 27,
  "prevOoze": 29,
- "updatedLabel": "November 2026 reading · collected 2026-12-11",
+ "updatedLabel": "November 2026 reading · collected 2026-12-12",
  "collection": {
   "status": "ok",
-  "changed": true,
+  "changed": false,
   "inputFingerprint": "5290fe8c0cb76e31d5816ee100a0ede4908c96ed5494550d75f512ac5359d8fb",
   "fingerprintSchemaVersion": 3,
   "vintageRetentionPolicy": "retain-all-unique-schema-v3-manifests",
@@ -38,7 +38,7 @@
    "contrib": 4,
    "delta": -14,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "housing": {
    "value": "7.23%",
@@ -63,7 +63,7 @@
    "contrib": 8,
    "delta": 3,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "credit": {
    "value": "2.8%",
@@ -81,7 +81,7 @@
    "contrib": 5,
    "delta": 0,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "auto": {
    "value": "8.0%",
@@ -99,7 +99,7 @@
    "contrib": 5,
    "delta": 0,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "jobs": {
    "value": "4.0%",
@@ -124,7 +124,7 @@
    "contrib": 2,
    "delta": -2,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "inflation": {
    "value": "3.7%",
@@ -144,7 +144,7 @@
    "contrib": 3,
    "delta": -1,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "financial": {
    "value": "-0.42",
@@ -164,7 +164,7 @@
    "contrib": 0,
    "delta": 3,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "foreclosures": {
    "value": "1.8%",
@@ -185,7 +185,7 @@
    },
    "contrib": 0,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "manufacturing": {
    "value": "1.7% YoY",
@@ -214,7 +214,7 @@
    },
    "contrib": 0,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "debtBurden": {
    "value": "21.8% of receipts",
@@ -242,7 +242,7 @@
    },
    "contrib": 0,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   }
  },
  "movers": [
