@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:58:26.653Z",
+ "generated": "2026-12-16T06:46:49.820Z",
  "methodologyVersion": "3.0.0",
  "month": "2026-11",
  "monthLabel": "November 2026",
@@ -7,15 +7,17 @@
  "prevMonthLabel": "September 2026",
  "ooze": 27,
  "prevOoze": 29,
- "updatedLabel": "November 2026 reading · collected 2026-12-15",
+ "updatedLabel": "November 2026 reading · collected 2026-12-16",
  "collection": {
   "status": "ok",
-  "changed": false,
-  "inputFingerprint": "5290fe8c0cb76e31d5816ee100a0ede4908c96ed5494550d75f512ac5359d8fb",
+  "changed": true,
+  "inputFingerprint": "0e765ba3855d6a5c4e6ac3f3814082f03136db5500ef45d1db62e5c78726ca92",
   "fingerprintSchemaVersion": 3,
   "vintageRetentionPolicy": "retain-all-unique-schema-v3-manifests",
-  "freshnessStatus": "current",
-  "staleLines": []
+  "freshnessStatus": "degraded",
+  "staleLines": [
+   "manufacturing"
+  ]
  },
  "calibration": {
   "a": 1.418684348943213,
@@ -23,8 +25,8 @@
  },
  "lines": {
   "gas": {
-   "value": "$3.46",
-   "asOf": "2026-12-07",
+   "value": "$3.39",
+   "asOf": "2026-12-14",
    "cadence": "weekly",
    "source": {
     "publisher": "U.S. Energy Information Administration",
@@ -38,7 +40,7 @@
    "contrib": 4,
    "delta": -14,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "housing": {
    "value": "7.23%",
@@ -213,7 +215,7 @@
     "transform": "same-month year-over-year percent change"
    },
    "contrib": 0,
-   "stale": false,
+   "stale": true,
    "updateStatus": "no-new-release"
   },
   "debtBurden": {
