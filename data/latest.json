@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:54:59.446Z",
+ "generated": "2026-12-17T18:37:55.041Z",
  "methodologyVersion": "3.0.0",
  "month": "2026-11",
  "monthLabel": "November 2026",
@@ -7,11 +7,11 @@
  "prevMonthLabel": "September 2026",
  "ooze": 27,
  "prevOoze": 29,
- "updatedLabel": "November 2026 reading · collected 2026-12-16",
+ "updatedLabel": "November 2026 reading · collected 2026-12-17",
  "collection": {
   "status": "ok",
   "changed": true,
-  "inputFingerprint": "5ca2fa910d21139e2e45eb2c67179c8c29bf287640375f8255d36b179ae28d7d",
+  "inputFingerprint": "f131586df5ffe1f8b41117b1abcca326ea93b307ee4165e8df59e96d6cf01864",
   "fingerprintSchemaVersion": 3,
   "vintageRetentionPolicy": "retain-all-unique-schema-v3-manifests",
   "freshnessStatus": "current",
@@ -41,8 +41,8 @@
    "updateStatus": "no-new-release"
   },
   "housing": {
-   "value": "7.23%",
-   "asOf": "2026-12-10",
+   "value": "7.15%",
+   "asOf": "2026-12-17",
    "cadence": "weekly",
    "source": {
     "publisher": "Freddie Mac",
@@ -63,7 +63,7 @@
    "contrib": 8,
    "delta": 3,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "credit": {
    "value": "2.8%",
@@ -116,8 +116,8 @@
    "secondary": {
     "publisher": "U.S. Department of Labor",
     "seriesId": "ICSA",
-    "value": 191750,
-    "asOf": "2026-12-05",
+    "value": 187000,
+    "asOf": "2026-12-12",
     "transform": "trailing four-week mean"
    },
    "stress": 12,
@@ -164,7 +164,7 @@
    "contrib": 0,
    "delta": 3,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "foreclosures": {
    "value": "1.8%",
@@ -214,7 +214,7 @@
    },
    "contrib": 0,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "debtBurden": {
    "value": "21.8% of receipts",
