@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:38:13.908Z",
+ "generated": "2026-12-18T18:22:20.626Z",
  "methodologyVersion": "3.0.0 (employment leg only)",
  "source": "FRED <ST>UR — state civilian unemployment rate",
  "method": {
@@ -12,16 +12,16 @@
   {
    "code": "DC",
    "name": "District of Columbia",
-   "month": "2026-10",
-   "unrate": 5.4,
-   "stress": 30.3,
-   "prevUnrate": 5.6,
+   "month": "2026-11",
+   "unrate": 5.2,
+   "stress": 27.7,
+   "prevUnrate": 5.4,
    "delta": 2.7
   },
   {
    "code": "CT",
    "name": "Connecticut",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 5.1,
    "stress": 26.3,
    "prevUnrate": 5.1,
@@ -30,16 +30,7 @@
   {
    "code": "CA",
    "name": "California",
-   "month": "2026-10",
-   "unrate": 5,
-   "stress": 25,
-   "prevUnrate": 5.1,
-   "delta": 1.3
-  },
-  {
-   "code": "MI",
-   "name": "Michigan",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 5,
    "stress": 25,
    "prevUnrate": 5,
@@ -48,43 +39,43 @@
   {
    "code": "AZ",
    "name": "Arizona",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 4.9,
    "stress": 23.7,
    "prevUnrate": 4.9,
    "delta": 0
   },
   {
-   "code": "OR",
-   "name": "Oregon",
-   "month": "2026-10",
+   "code": "MI",
+   "name": "Michigan",
+   "month": "2026-11",
    "unrate": 4.9,
    "stress": 23.7,
    "prevUnrate": 5,
    "delta": 1.3
   },
   {
-   "code": "NM",
-   "name": "New Mexico",
-   "month": "2026-10",
-   "unrate": 4.8,
-   "stress": 22.3,
-   "prevUnrate": 4.7,
+   "code": "MN",
+   "name": "Minnesota",
+   "month": "2026-11",
+   "unrate": 4.7,
+   "stress": 21,
+   "prevUnrate": 4.6,
    "delta": -1.3
   },
   {
-   "code": "NV",
-   "name": "Nevada",
-   "month": "2026-10",
+   "code": "NM",
+   "name": "New Mexico",
+   "month": "2026-11",
    "unrate": 4.7,
    "stress": 21,
-   "prevUnrate": 4.7,
-   "delta": 0
+   "prevUnrate": 4.8,
+   "delta": 1.3
   },
   {
-   "code": "WA",
-   "name": "Washington",
-   "month": "2026-10",
+   "code": "OR",
+   "name": "Oregon",
+   "month": "2026-11",
    "unrate": 4.7,
    "stress": 21,
    "prevUnrate": 4.8,
@@ -93,52 +84,34 @@
   {
    "code": "DE",
    "name": "Delaware",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 4.6,
    "stress": 19.7,
    "prevUnrate": 4.6,
    "delta": 0
   },
   {
-   "code": "KY",
-   "name": "Kentucky",
-   "month": "2026-10",
+   "code": "NV",
+   "name": "Nevada",
+   "month": "2026-11",
    "unrate": 4.6,
    "stress": 19.7,
    "prevUnrate": 4.7,
    "delta": 1.3
   },
   {
-   "code": "MN",
-   "name": "Minnesota",
-   "month": "2026-10",
+   "code": "WA",
+   "name": "Washington",
+   "month": "2026-11",
    "unrate": 4.6,
    "stress": 19.7,
-   "prevUnrate": 4.5,
-   "delta": -1.3
-  },
-  {
-   "code": "IL",
-   "name": "Illinois",
-   "month": "2026-10",
-   "unrate": 4.5,
-   "stress": 18.3,
-   "prevUnrate": 4.6,
+   "prevUnrate": 4.7,
    "delta": 1.3
   },
   {
    "code": "CO",
    "name": "Colorado",
-   "month": "2026-10",
-   "unrate": 4.4,
-   "stress": 17,
-   "prevUnrate": 4.1,
-   "delta": -4
-  },
-  {
-   "code": "TX",
-   "name": "Texas",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 4.4,
    "stress": 17,
    "prevUnrate": 4.4,
@@ -147,88 +120,106 @@
   {
    "code": "AK",
    "name": "Alaska",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 4.3,
    "stress": 15.7,
    "prevUnrate": 4.3,
    "delta": 0
   },
   {
-   "code": "FL",
-   "name": "Florida",
-   "month": "2026-10",
+   "code": "IL",
+   "name": "Illinois",
+   "month": "2026-11",
+   "unrate": 4.3,
+   "stress": 15.7,
+   "prevUnrate": 4.5,
+   "delta": 2.7
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "month": "2026-11",
+   "unrate": 4.3,
+   "stress": 15.7,
+   "prevUnrate": 4.6,
+   "delta": 4
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "month": "2026-11",
    "unrate": 4.3,
    "stress": 15.7,
    "prevUnrate": 4.4,
    "delta": 1.3
   },
   {
+   "code": "FL",
+   "name": "Florida",
+   "month": "2026-11",
+   "unrate": 4.1,
+   "stress": 13,
+   "prevUnrate": 4.3,
+   "delta": 2.7
+  },
+  {
    "code": "MA",
    "name": "Massachusetts",
-   "month": "2026-10",
-   "unrate": 4.2,
-   "stress": 14.3,
-   "prevUnrate": 4.3,
-   "delta": 1.3
-  },
-  {
-   "code": "NJ",
-   "name": "New Jersey",
-   "month": "2026-10",
-   "unrate": 4.2,
-   "stress": 14.3,
-   "prevUnrate": 4.2,
-   "delta": 0
-  },
-  {
-   "code": "NY",
-   "name": "New York",
-   "month": "2026-10",
-   "unrate": 4.2,
-   "stress": 14.3,
-   "prevUnrate": 4.3,
-   "delta": 1.3
-  },
-  {
-   "code": "OK",
-   "name": "Oklahoma",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 4.1,
    "stress": 13,
    "prevUnrate": 4.2,
    "delta": 1.3
   },
   {
-   "code": "WV",
-   "name": "West Virginia",
-   "month": "2026-10",
+   "code": "NJ",
+   "name": "New Jersey",
+   "month": "2026-11",
+   "unrate": 4.1,
+   "stress": 13,
+   "prevUnrate": 4.2,
+   "delta": 1.3
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "month": "2026-11",
+   "unrate": 4.1,
+   "stress": 13,
+   "prevUnrate": 4.2,
+   "delta": 1.3
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "month": "2026-11",
    "unrate": 4,
    "stress": 11.7,
-   "prevUnrate": 4,
-   "delta": 0
+   "prevUnrate": 4.1,
+   "delta": 1.3
   },
   {
    "code": "KS",
    "name": "Kansas",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.9,
    "stress": 10.3,
-   "prevUnrate": 3.8,
-   "delta": -1.3
-  },
-  {
-   "code": "LA",
-   "name": "Louisiana",
-   "month": "2026-10",
-   "unrate": 3.9,
-   "stress": 10.3,
-   "prevUnrate": 4,
-   "delta": 1.3
+   "prevUnrate": 3.9,
+   "delta": 0
   },
   {
    "code": "SC",
    "name": "South Carolina",
-   "month": "2026-10",
+   "month": "2026-11",
+   "unrate": 3.9,
+   "stress": 10.3,
+   "prevUnrate": 3.9,
+   "delta": 0
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "month": "2026-11",
    "unrate": 3.9,
    "stress": 10.3,
    "prevUnrate": 4,
@@ -237,16 +228,16 @@
   {
    "code": "AR",
    "name": "Arkansas",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.8,
    "stress": 9,
-   "prevUnrate": 3.9,
-   "delta": 1.3
+   "prevUnrate": 3.8,
+   "delta": 0
   },
   {
-   "code": "MD",
-   "name": "Maryland",
-   "month": "2026-10",
+   "code": "LA",
+   "name": "Louisiana",
+   "month": "2026-11",
    "unrate": 3.8,
    "stress": 9,
    "prevUnrate": 3.9,
@@ -255,16 +246,34 @@
   {
    "code": "ID",
    "name": "Idaho",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.7,
    "stress": 7.7,
-   "prevUnrate": 3.6,
+   "prevUnrate": 3.7,
+   "delta": 0
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "month": "2026-11",
+   "unrate": 3.7,
+   "stress": 7.7,
+   "prevUnrate": 3.8,
+   "delta": 1.3
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "month": "2026-11",
+   "unrate": 3.6,
+   "stress": 6.3,
+   "prevUnrate": 3.5,
    "delta": -1.3
   },
   {
    "code": "MO",
    "name": "Missouri",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.6,
    "stress": 6.3,
    "prevUnrate": 3.6,
@@ -273,35 +282,26 @@
   {
    "code": "VA",
    "name": "Virginia",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.6,
    "stress": 6.3,
    "prevUnrate": 3.6,
    "delta": 0
   },
   {
-   "code": "AL",
-   "name": "Alabama",
-   "month": "2026-10",
-   "unrate": 3.5,
-   "stress": 5,
-   "prevUnrate": 3.5,
-   "delta": 0
-  },
-  {
    "code": "GA",
    "name": "Georgia",
-   "month": "2026-10",
-   "unrate": 3.3,
+   "month": "2026-11",
+   "unrate": 3.4,
    "stress": 5,
-   "prevUnrate": 3.2,
+   "prevUnrate": 3.3,
    "delta": 0
   },
   {
    "code": "HI",
    "name": "Hawaii",
-   "month": "2026-10",
-   "unrate": 2.8,
+   "month": "2026-11",
+   "unrate": 2.7,
    "stress": 5,
    "prevUnrate": 2.8,
    "delta": 0
@@ -309,8 +309,8 @@
   {
    "code": "IN",
    "name": "Indiana",
-   "month": "2026-10",
-   "unrate": 3.4,
+   "month": "2026-11",
+   "unrate": 3.5,
    "stress": 5,
    "prevUnrate": 3.4,
    "delta": 0
@@ -318,16 +318,16 @@
   {
    "code": "IA",
    "name": "Iowa",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.3,
    "stress": 5,
-   "prevUnrate": 3.2,
+   "prevUnrate": 3.3,
    "delta": 0
   },
   {
    "code": "ME",
    "name": "Maine",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.3,
    "stress": 5,
    "prevUnrate": 3.3,
@@ -336,17 +336,17 @@
   {
    "code": "MS",
    "name": "Mississippi",
-   "month": "2026-10",
-   "unrate": 3.4,
+   "month": "2026-11",
+   "unrate": 3.5,
    "stress": 5,
-   "prevUnrate": 3.3,
+   "prevUnrate": 3.4,
    "delta": 0
   },
   {
    "code": "MT",
    "name": "Montana",
-   "month": "2026-10",
-   "unrate": 3.1,
+   "month": "2026-11",
+   "unrate": 3,
    "stress": 5,
    "prevUnrate": 3.1,
    "delta": 0
@@ -354,25 +354,25 @@
   {
    "code": "NE",
    "name": "Nebraska",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 2.8,
    "stress": 5,
-   "prevUnrate": 2.9,
+   "prevUnrate": 2.8,
    "delta": 0
   },
   {
    "code": "NH",
    "name": "New Hampshire",
-   "month": "2026-10",
-   "unrate": 2.5,
+   "month": "2026-11",
+   "unrate": 2.3,
    "stress": 5,
-   "prevUnrate": 2.6,
+   "prevUnrate": 2.5,
    "delta": 0
   },
   {
    "code": "NC",
    "name": "North Carolina",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.4,
    "stress": 5,
    "prevUnrate": 3.4,
@@ -381,8 +381,8 @@
   {
    "code": "ND",
    "name": "North Dakota",
-   "month": "2026-10",
-   "unrate": 2.2,
+   "month": "2026-11",
+   "unrate": 2.3,
    "stress": 5,
    "prevUnrate": 2.2,
    "delta": 0
@@ -390,7 +390,7 @@
   {
    "code": "OH",
    "name": "Ohio",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.4,
    "stress": 5,
    "prevUnrate": 3.4,
@@ -399,25 +399,25 @@
   {
    "code": "PA",
    "name": "Pennsylvania",
-   "month": "2026-10",
-   "unrate": 3.5,
+   "month": "2026-11",
+   "unrate": 3.4,
    "stress": 5,
-   "prevUnrate": 3.6,
-   "delta": 1.3
+   "prevUnrate": 3.5,
+   "delta": 0
   },
   {
    "code": "RI",
    "name": "Rhode Island",
-   "month": "2026-10",
-   "unrate": 3.5,
+   "month": "2026-11",
+   "unrate": 3.4,
    "stress": 5,
-   "prevUnrate": 3.6,
-   "delta": 1.3
+   "prevUnrate": 3.5,
+   "delta": 0
   },
   {
    "code": "SD",
    "name": "South Dakota",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 2,
    "stress": 5,
    "prevUnrate": 2,
@@ -426,8 +426,8 @@
   {
    "code": "TN",
    "name": "Tennessee",
-   "month": "2026-10",
-   "unrate": 3.4,
+   "month": "2026-11",
+   "unrate": 3.5,
    "stress": 5,
    "prevUnrate": 3.4,
    "delta": 0
@@ -435,8 +435,8 @@
   {
    "code": "UT",
    "name": "Utah",
-   "month": "2026-10",
-   "unrate": 3.5,
+   "month": "2026-11",
+   "unrate": 3.4,
    "stress": 5,
    "prevUnrate": 3.5,
    "delta": 0
@@ -444,7 +444,7 @@
   {
    "code": "VT",
    "name": "Vermont",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 2.6,
    "stress": 5,
    "prevUnrate": 2.6,
@@ -453,19 +453,19 @@
   {
    "code": "WI",
    "name": "Wisconsin",
-   "month": "2026-10",
+   "month": "2026-11",
    "unrate": 3.3,
    "stress": 5,
-   "prevUnrate": 3.2,
+   "prevUnrate": 3.3,
    "delta": 0
   },
   {
    "code": "WY",
    "name": "Wyoming",
-   "month": "2026-10",
-   "unrate": 3.1,
+   "month": "2026-11",
+   "unrate": 3.2,
    "stress": 5,
-   "prevUnrate": 3,
+   "prevUnrate": 3.1,
    "delta": 0
   }
  ]
