@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T18:21:59.116Z",
+ "generated": "2026-12-21T21:50:06.963Z",
  "methodologyVersion": "3.0.0",
  "month": "2026-11",
  "monthLabel": "November 2026",
@@ -7,7 +7,7 @@
  "prevMonthLabel": "September 2026",
  "ooze": 27,
  "prevOoze": 29,
- "updatedLabel": "November 2026 reading · collected 2026-12-18",
+ "updatedLabel": "November 2026 reading · collected 2026-12-21",
  "collection": {
   "status": "ok",
   "changed": false,
