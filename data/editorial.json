@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "monthLabel": "November 2026",
- "generated": "2026-12-22T20:00:30.137Z",
+ "generated": "2026-12-23T19:41:58.625Z",
  "byline": "Drafted by OOZEBOT · reviewed by the Division of Economic Containment",
  "verdict": "Calmer than 6 of every 10 months since 2003",
  "summary": "The November 2026 Ooze Level sealed at {{s:2026-11}} out of 100 — Sticky territory, down 2 from September 2026. Calmer than 6 of every 10 months since 2003. The heaviest line was housing at 8 ounces.",
@@ -16,7 +16,7 @@
   "financial": "Pressure from financial conditions climbed 3 points with the Chicago Fed's conditions index at -0.43.",
   "foreclosures": "Mortgage distress held roughly steady — down 1 point with mortgage delinquency at 1.8%. (Auxiliary sensor — observed, but carries no score weight.)",
   "manufacturing": "Manufacturing was flat this month. (Auxiliary sensor — observed, but carries no score weight.)",
-  "debtBurden": "Pressure from debtBurden climbed 3 points. (Auxiliary sensor — observed, but carries no score weight.)"
+  "debtBurden": "DebtBurden held roughly steady — up 2 points. (Auxiliary sensor — observed, but carries no score weight.)"
  },
  "confidence": "Methodology v3.0.0. All source feeds current at collection. 14 recorded changes to published history on the public record (data/revisions.json); the cause of each is logged, not inferred. 1 methodology recalibration is separately identified in that record. Every figure traces to a cited public series; the integrity gate verified plausibility bounds and calibration anchors before publication.",
  "crosschecks": {
