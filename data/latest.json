@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:39:32.009Z",
+ "generated": "2026-12-25T19:27:08.460Z",
  "methodologyVersion": "3.0.0",
  "month": "2026-11",
  "monthLabel": "November 2026",
@@ -7,10 +7,10 @@
  "prevMonthLabel": "September 2026",
  "ooze": 27,
  "prevOoze": 29,
- "updatedLabel": "November 2026 reading · collected 2026-12-24",
+ "updatedLabel": "November 2026 reading · collected 2026-12-25",
  "collection": {
   "status": "ok",
-  "changed": true,
+  "changed": false,
   "inputFingerprint": "b9cb4c7921117e049a04c94b66d84bbbb07531df4978f9123cdf467fcbe4626b",
   "fingerprintSchemaVersion": 3,
   "vintageRetentionPolicy": "retain-all-unique-schema-v3-manifests",
@@ -63,7 +63,7 @@
    "contrib": 8,
    "delta": 3,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "credit": {
    "value": "2.8%",
