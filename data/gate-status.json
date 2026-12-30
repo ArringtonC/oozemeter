@@ -2,7 +2,9 @@
  "status": "pass",
  "month": "2026-11",
  "headline": 27,
- "warnings": [],
+ "warnings": [
+  "revision: 3 past month(s) moved >=1pt (logged in data/revisions.json)"
+ ],
  "failures": [],
- "generated": "2026-12-29T20:57:11.919Z"
+ "generated": "2026-12-30T20:31:10.252Z"
 }

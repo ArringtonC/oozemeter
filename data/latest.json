@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:57:11.919Z",
+ "generated": "2026-12-30T20:31:10.252Z",
  "methodologyVersion": "3.0.0",
  "month": "2026-11",
  "monthLabel": "November 2026",
@@ -7,11 +7,11 @@
  "prevMonthLabel": "September 2026",
  "ooze": 27,
  "prevOoze": 29,
- "updatedLabel": "November 2026 reading · collected 2026-12-29",
+ "updatedLabel": "November 2026 reading · collected 2026-12-30",
  "collection": {
   "status": "ok",
   "changed": true,
-  "inputFingerprint": "6ae5f0b07ffcd7329476d4da9e2b280dc0767267ae6d451778c0a4d35f448ee6",
+  "inputFingerprint": "6548aaed9b2ed1f79c1e4954698744a0e18a190c46f0075550da2743b8689749",
   "fingerprintSchemaVersion": 3,
   "vintageRetentionPolicy": "retain-all-unique-schema-v3-manifests",
   "freshnessStatus": "current",
@@ -38,7 +38,7 @@
    "contrib": 4,
    "delta": -14,
    "stale": false,
-   "updateStatus": "new-observation"
+   "updateStatus": "no-new-release"
   },
   "housing": {
    "value": "7.21%",
@@ -147,8 +147,8 @@
    "updateStatus": "no-new-release"
   },
   "financial": {
-   "value": "-0.43",
-   "asOf": "2026-12-18",
+   "value": "-0.44",
+   "asOf": "2026-12-25",
    "cadence": "weekly",
    "contributesToOoze": true,
    "source": {
@@ -164,7 +164,7 @@
    "contrib": 0,
    "delta": 3,
    "stale": false,
-   "updateStatus": "no-new-release"
+   "updateStatus": "new-observation"
   },
   "foreclosures": {
    "value": "1.8%",
@@ -514,7 +514,7 @@
   ],
   [
    2008.25,
-   66
+   65
   ],
   [
    2008.333,
@@ -890,7 +890,7 @@
   ],
   [
    2016.083,
-   22
+   23
   ],
   [
    2016.167,
@@ -954,7 +954,7 @@
   ],
   [
    2017.417,
-   21
+   20
   ],
   [
    2017.5,

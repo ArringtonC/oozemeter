@@ -2925,5 +2925,26 @@
     "new": 27
    }
   ]
+ },
+ {
+  "detected": "2026-12-30T20:31:10.252Z",
+  "type": "history-changed-cause-unattributed",
+  "changes": [
+   {
+    "t": 2008.25,
+    "old": 66,
+    "new": 65
+   },
+   {
+    "t": 2016.083,
+    "old": 22,
+    "new": 23
+   },
+   {
+    "t": 2017.417,
+    "old": 21,
+    "new": 20
+   }
+  ]
  }
 ]
