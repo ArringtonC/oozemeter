@@ -128,6 +128,9 @@ td.sym small.two{display:none;color:var(--mut);font-weight:400;font-size:12.5px}
 section.ovs{border:0;margin:0 0 28px;padding:0}
 @media (max-width:640px){.card{grid-template-columns:1fr 1fr}.card>div:nth-child(3){border-left:0}.card>div:nth-child(n+3){border-top:1px solid var(--line)}
   td.w,th.w{display:none}td.sym small.two{display:block}.tabs{gap:14px;margin-left:0}.nav{gap:10px 14px;padding:12px 16px}#quick,#detail{padding:16px}table{font-size:15px}td,th{padding:8px 6px}}
+/* a phone (390 px): the size columns go (the detail screen has them); nothing may be wider than the screen */
+@media (max-width:480px){td.n,th.n{display:none}table{font-size:13.5px}td,th{padding:7px 4px}td.chev{width:12px;padding-left:0}td.sym .tag{display:block;width:max-content;max-width:100%;white-space:normal;margin:3px 0 0}td.r.mut,td.r.pend{overflow-wrap:anywhere}}
+@media (max-width:374px){table{font-size:12px}td,th{padding:6px 2px}#quick,#detail{padding:12px}td.sym .tag{font-size:10px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <div class="nav"><div class="brand">
@@ -247,13 +250,13 @@ const sel=()=>decodeURIComponent(location.hash.slice(1));
 function table(list){
   if(!list.length)return $("p","empty","No trades.");
   const tb=$("table"),hr=$("tr"),body=$("tbody");
-  [["Symbol"],["Side"],["Qty","r"],["Entry","r"],["Exit","r"],["P&L","r"],["%","r"]].forEach(([h,c])=>hr.append($("th",c||null,h)));
+  [["Symbol"],["Side"],["Qty","r n"],["Entry","r"],["Exit","r"],["P&L","r"],["%","r n"]].forEach(([h,c])=>hr.append($("th",c||null,h)));
   const th=$("thead");th.append(hr);tb.append(th,body);
   for(const r of list){const t=r.t,tr=$("tr",r.id===sel()?"on":null);
     const sym=$("td","sym",t.symbol),kw=kindWord(r.b.kind);sym.append($("span","tag "+(kw==="Shadow"?"sh":"rp"),kw),$("small",null,dmed(r.day)));
     const c=plCell(t),pl=$("td","r pl num "+c.cls,c.txt);pl.title=c.title;
-    const pc=$("td","r num",pctText(t.pct));pc.title="return = result ÷ (entry × size), after the 0.05% stress view"+(t.result?"":" (unrealized)");
-    tr.append(sym,$("td",null,side(t)),$("td","r num",String(t.size)),$("td","r num",t.entry&&t.entry.v!=null?usd(t.entry.v):"—"),
+    const pc=$("td","r num n",pctText(t.pct));pc.title="return = result ÷ (entry × size), after the 0.05% stress view"+(t.result?"":" (unrealized)");
+    tr.append(sym,$("td",null,side(t)),$("td","r num n",String(t.size)),$("td","r num",t.entry&&t.entry.v!=null?usd(t.entry.v):"—"),
       $("td","r num",t.exit&&t.exit.v!=null?usd(t.exit.v):(isClosed(t)?"not shown":"Open")),pl,pc);
     tr.tabIndex=0;tr.onclick=()=>{location.hash=r.id};tr.onkeydown=e=>{if(e.key==="Enter")location.hash=r.id};
     body.append(tr);}
@@ -361,7 +364,7 @@ function ovTable(list,cols,warn){
   for(const r of list){const t=r.t,tr=$("tr");
     const sym=$("td","sym",t.symbol);if(/guarded/.test(kindWord(r.b.kind)))sym.append($("span","tag","guarded rerun"));sym.append($("small",null,cols[1][0]==="Date"?"":t12(t.entry_time)),$("small","two","Stop "+px(t.stop)+" · Target "+px(t.target)));
     const cell={Side:()=>$("td",null,side(t)),Date:()=>$("td",null,new Date(r.day+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})),
-      Shares:()=>$("td","r num",String(t.size)),Entry:()=>$("td","r num",px(t.entry)),Stop:()=>$("td","r num w",px(t.stop)),Target:()=>$("td","r num w",px(t.target)),
+      Shares:()=>$("td","r num n",String(t.size)),Entry:()=>$("td","r num",px(t.entry)),Stop:()=>$("td","r num w",px(t.stop)),Target:()=>$("td","r num w",px(t.target)),
       Exit:()=>$("td","r num w",t.exit?px(t.exit):"—"),
       Result:()=>{const c=t.result?$("td","r num pl "+(t.result[VIEW]<0?"neg":"pos"),money(t.result[VIEW])):isClosed(t)?$("td","r mut","Closed · result not shown publicly"):$("td","r pend",t.status&&/end of the data/.test(t.status)?"Open at the end of the data":"Open");c.title="after the 0.05% stress view";return c}};
     tr.append(sym,...cols.slice(1).map(([h])=>cell[h]()),$("td","chev","›"));
@@ -382,11 +385,11 @@ function overview(){
       .forEach(([k,v,i])=>{const d=$("div");d.append($("small",null,k),$("b","num",v));if(i)d.append($("i",null,i));card.append(d)});box.append(card)});
   const acc=rows.filter(r=>r.day===od&&(kindWord(r.b.kind)==="Shadow"||kindWord(r.b.kind)==="Forward paper")),open=acc.filter(r=>!isClosed(r.t)),closed=acc.filter(r=>isClosed(r.t));
   const sa=document.getElementById("oacct");sa.textContent="";
-  if(open.length){const h=$("div","shd");h.append($("h2",null,open.length>1?"Open positions":"Open position"));sa.append(h,ovTable(open,[["Symbol"],["Side"],["Shares","r"],["Entry","r"],["Stop","r w"],["Target","r w"]],true))}
-  if(closed.length){const h=$("div","shd");h.append($("h2",null,"Closed today"));sa.append(h,ovTable(closed,[["Symbol"],["Side"],["Shares","r"],["Entry","r"],["Exit","r w"],["Result","r"]],true))}
+  if(open.length){const h=$("div","shd");h.append($("h2",null,open.length>1?"Open positions":"Open position"));sa.append(h,ovTable(open,[["Symbol"],["Side"],["Shares","r n"],["Entry","r"],["Stop","r w"],["Target","r w"]],true))}
+  if(closed.length){const h=$("div","shd");h.append($("h2",null,"Closed today"));sa.append(h,ovTable(closed,[["Symbol"],["Side"],["Shares","r n"],["Entry","r"],["Exit","r w"],["Result","r"]],true))}
   if(!acc.length){const h=$("div","shd");h.append($("h2",null,"No account trades this day"));sa.append(h)}
   const rep=rows.filter(r=>/^Replay/.test(kindWord(r.b.kind))&&r.day!==od).sort((a,b)=>a.day<b.day?1:-1),ro=document.getElementById("orep");ro.textContent="";
-  ro.append(rep.length?ovTable(rep,[["Symbol"],["Date"],["Side"],["Shares","r"],["Entry","r"],["Result","r"]],false):$("p","empty","No replays of other days."));
+  ro.append(rep.length?ovTable(rep,[["Symbol"],["Date"],["Side"],["Shares","r n"],["Entry","r"],["Result","r"]],false):$("p","empty","No replays of other days."));
 }
 
 let tab="overview";
