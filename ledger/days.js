@@ -1,6 +1,6 @@
 window.DAYS = {
  "banner": "delayed, simulated, paper only, not a signal",
- "built": "2026-12-31T01:45:33+00:00",
+ "built": "2026-12-31T01:53:00+00:00",
  "days": [
   {
    "bots": [
@@ -468,7 +468,7 @@ window.DAYS = {
      "kind": "RECONSTRUCTION \u00b7 GUARDED RERUN",
      "name": "Ledger mechanical \u00b7 delayed (reconstruction, GUARDED RERUN: not of record, owner to decide)",
      "note": "the data ended before the close: an open trade is OPEN at the end of the data, not credited",
-     "source": "consolidated (SIP) five-minute candles, 15 minutes delayed; thesis/paper_trader/run_2026-12-28/ (committed)",
+     "source": "consolidated (SIP) five-minute candles, 15 minutes delayed; thesis/paper_trader/run_2026-12-28_guarded/ (committed)",
      "trades": [
       {
        "candles": [
@@ -933,6 +933,7 @@ window.DAYS = {
      "windows": []
     }
    ],
+   "correction": "Corrected 1 time(s) after the day closed (latest Dec 30, 2026 7:53 PM CT): the original stays in ledger/days/2026-12-28.json; see ledger/corrections/",
    "day": "2026-12-28",
    "foot": "paper only \u00b7 simulated fills \u00b7 not a signal \u00b7 not advice"
   },
@@ -1571,7 +1572,7 @@ window.DAYS = {
      "kind": "RECONSTRUCTION \u00b7 GUARDED RERUN",
      "name": "Ledger mechanical \u00b7 delayed (reconstruction, GUARDED RERUN: not of record, owner to decide)",
      "note": null,
-     "source": "consolidated (SIP) five-minute candles, 15 minutes delayed; thesis/paper_trader/run_2026-12-29/ (committed)",
+     "source": "consolidated (SIP) five-minute candles, 15 minutes delayed; thesis/paper_trader/run_2026-12-29_guarded/ (committed)",
      "trades": [
       {
        "candles": [
@@ -2205,6 +2206,7 @@ window.DAYS = {
      "windows": []
     }
    ],
+   "correction": "Corrected 1 time(s) after the day closed (latest Dec 30, 2026 7:53 PM CT): the original stays in ledger/days/2026-12-29.json; see ledger/corrections/",
    "day": "2026-12-29",
    "foot": "paper only \u00b7 simulated fills \u00b7 not a signal \u00b7 not advice"
   },
@@ -2941,7 +2943,7 @@ window.DAYS = {
         "src": "consolidated",
         "v": 460.14
        },
-       "exit_reason": "end of day",
+       "exit_reason": "stop",
        "exit_time": "12:15",
        "fill_rule": "filled at this candle's open (Hermes's fill rule)",
        "last": {
@@ -2956,7 +2958,7 @@ window.DAYS = {
        "reason": "breakout (filled at this candle's open (Hermes's fill rule))",
        "result": {
         "0.05% stress": -80.36,
-        "Schwab est.": -68.34,
+        "Schwab est.": -69.28,
         "before costs": -65.6
        },
        "review": null,
@@ -2982,7 +2984,7 @@ window.DAYS = {
         ],
         [
          "12:15:00",
-         "exit: end of day at $460.14"
+         "exit: stop at $460.14"
         ]
        ],
        "unrealized": null
@@ -3606,7 +3608,7 @@ window.DAYS = {
      "kind": "RECONSTRUCTION \u00b7 GUARDED RERUN",
      "name": "Ledger mechanical \u00b7 delayed (reconstruction, GUARDED RERUN: not of record, owner to decide)",
      "note": null,
-     "source": "consolidated (SIP) five-minute candles, 15 minutes delayed; thesis/paper_trader/run_2026-12-30/ (committed)",
+     "source": "consolidated (SIP) five-minute candles, 15 minutes delayed; thesis/paper_trader/run_2026-12-30_guarded/ (committed)",
      "trades": [
       {
        "candles": [
@@ -4174,7 +4176,7 @@ window.DAYS = {
         "src": "consolidated",
         "v": 460.14
        },
-       "exit_reason": "end of day",
+       "exit_reason": "stop",
        "exit_time": "12:15",
        "fill_rule": "filled at this candle's open (Hermes's fill rule)",
        "last": {
@@ -4189,7 +4191,7 @@ window.DAYS = {
        "reason": "breakout (filled at this candle's open (Hermes's fill rule))",
        "result": {
         "0.05% stress": -80.36,
-        "Schwab est.": -68.34,
+        "Schwab est.": -69.28,
         "before costs": -65.6
        },
        "review": null,
@@ -4215,7 +4217,7 @@ window.DAYS = {
         ],
         [
          "12:15:00",
-         "exit: end of day at $460.14"
+         "exit: stop at $460.14"
         ]
        ],
        "unrealized": null
@@ -4772,7 +4774,7 @@ window.DAYS = {
        "data_age_s": null,
        "decided": null,
        "direction": "short",
-       "duration_min": -15,
+       "duration_min": 135,
        "duration_open": false,
        "entry": {
         "at": null,
@@ -4784,10 +4786,10 @@ window.DAYS = {
        "exit": {
         "at": null,
         "src": "consolidated",
-        "v": 460.14
+        "v": 461.88
        },
-       "exit_reason": "end of day",
-       "exit_time": "12:15",
+       "exit_reason": "stop",
+       "exit_time": "14:45",
        "fill_rule": "filled at this candle's open (Hermes's fill rule)",
        "last": {
         "asof": "3:00 PM CT, 15 minutes delayed",
@@ -4795,14 +4797,14 @@ window.DAYS = {
         "src": "consolidated",
         "v": 461.76
        },
-       "pct": -0.065,
+       "pct": -0.443,
        "planned_risk": 65.31,
        "potential": 555.16,
        "reason": "retest (filled at this candle's open (Hermes's fill rule))",
        "result": {
-        "0.05% stress": -9.61,
-        "Schwab est.": 2.38,
-        "before costs": 5.12
+        "0.05% stress": -65.31,
+        "Schwab est.": -54.24,
+        "before costs": -50.56
        },
        "review": null,
        "rr_cost": 8.5,
@@ -4822,12 +4824,12 @@ window.DAYS = {
        },
        "timeline": [
         [
-         "12:15:00",
-         "exit: end of day at $460.14"
-        ],
-        [
          "12:30:00",
          "fill: 32 at $460.30 (filled at this candle's open (Hermes's fill rule))"
+        ],
+        [
+         "14:45:00",
+         "exit: stop at $461.88"
         ]
        ],
        "unrealized": null
@@ -4852,6 +4854,7 @@ window.DAYS = {
      "windows": []
     }
    ],
+   "correction": "Corrected 1 time(s) after the day closed (latest Dec 30, 2026 7:53 PM CT): the original stays in ledger/days/2026-12-30.json; see ledger/corrections/",
    "day": "2026-12-30",
    "foot": "paper only \u00b7 simulated fills \u00b7 not a signal \u00b7 not advice"
   }
